@@ -4,7 +4,7 @@
 	<modelVersion>4.0.0</modelVersion>
 	<groupId>io.github.charafeddinemechalikh</groupId>
 	<artifactId>pureedgesim</artifactId>
-	<version>6.1</version>
+	<version>6.1.1</version>
 	<name>PureEdgeSim</name>
 	<url>https://github.com/CharafeddineMechalikh/PureEdgeSim</url>
 	<description>A simulator for edge computing environments</description>
@@ -384,6 +384,7 @@
 					<source>PureEdgeSim/examples/Example27</source>
 					<source>PureEdgeSim/examples/Example28</source>
 					<source>PureEdgeSim/examples/Example29</source>
+					<source>PureEdgeSim/examples/Example30</source>
 							</sources>
 						</configuration>
 					</execution>

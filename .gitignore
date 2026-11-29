@@ -1,33 +1,38 @@
+# Only the PureEdgeSim simulator source is tracked.
+/*
+!/PureEdgeSim/
+!/libs/
+!/resources/
+!/docs/
+!/.github/
+!/.gitignore
+!/.appveyor.yml
+!/.travis.yml
+!/CHANGELOG.md
+!/CITATION.cff
+!/Codeofconduct.md
+!/CONTRIBUTING.md
+!/LICENSE
+!/README.md
+!/pom.xml
+!/robots.txt
+!/_config.yml
+
+# Never track manuscripts, research projects, generated figures or PDFs.
+*.pdf
+**/paper/
+01_*/
+02_*/
+03_*/
+04_*/
+05_*/
+crosssim/
+research_common/
+research_edge_2026/
+_dependencies/
+_deps_pureedgesim_python/
+_figcheck*/
+_includes/
+_mermaid/
+output/
 target/
-/output/
-/PureEdgeSim/output/
-/PureEdgeSim/examples/*/output/*
-!/PureEdgeSim/examples/*/output/.gitkeep
-
-#Ignore IntelliJ IDEA project files
-.idea/
-*.uml
-*.iml
-*.ipr
-*.iws
-
-#Eclipse project files
-.classpath
-.project
-.settings/
-bin/
-
-#NetBeans project files
-nbproject/
-**/nb-configuration.xml
-
-#Windows files
-Thumbs.db
-ehthumbs.db
-Desktop.ini
-
-#Local test artifacts
-*.log
-cp.txt
-hs_err_pid*
-test-output/
